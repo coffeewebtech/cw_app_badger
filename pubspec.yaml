@@ -3,9 +3,9 @@ description: >
   App launcher badge plugin for iOS and Android with Swift Package Manager
   support. Maintained fork based on the discontinued flutter_app_badger.
 version: 1.0.0
-homepage: https://github.com/CoffeeWeb12345/cw_app_badger
-repository: https://github.com/CoffeeWeb12345/cw_app_badger
-issue_tracker: https://github.com/CoffeeWeb12345/cw_app_badger/issues
+homepage: https://github.com/VishalDev-cw/cw_app_badger
+repository: https://github.com/VishalDev-cw/cw_app_badger
+issue_tracker: https://github.com/VishalDev-cw/cw_app_badger/issues
 topics:
   - badge
   - notifications

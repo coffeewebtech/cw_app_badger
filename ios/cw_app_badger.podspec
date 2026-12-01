@@ -10,7 +10,7 @@ Pod::Spec.new do |s|
 App launcher badge plugin for iOS and Android. Maintained fork based on
 flutter_app_badger, with SPM support and iOS 16+ badge APIs.
                        DESC
-  s.homepage         = 'https://github.com/CoffeeWeb12345/cw_app_badger'
+  s.homepage         = 'https://github.com/VishalDev-cw/cw_app_badger'
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'CoffeeWeb' => 'coffeewebtech@gmail.com' }
   s.source           = { :path => '.' }
